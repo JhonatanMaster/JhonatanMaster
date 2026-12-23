@@ -1,6 +1,6 @@
 # Jhonatan Frossard Novais
 
-**Engenheiro da Computação | Desenvolvedor Java | Sistemas fiscais (NFe, IBS e CBS) e visão computacional**
+**Engenheiro da Computação | Desenvolvedor Java | Sistemas fiscais (implementados as novas regras com IBS e CBS) e visão computacional**
 
 Cuido da área fiscal do ERP da empresa onde trabalho. Hoje implemento no sistema as regras da Reforma Tributária: leio as notas técnicas e os schemas da SEFAZ, valido o entendimento com a equipe fiscal e transformo isso em código. Também já criei e vendi projetos de visão computacional e construo aplicações web completas, do banco ao deploy.
 
@@ -21,7 +21,7 @@ Cuido da área fiscal do ERP da empresa onde trabalho. Hoje implemento no sistem
 | | |
 |---|---|
 | **Atuação** | Backend Java e regras fiscais em ERP |
-| **Stack principal** | Java, SQL, Spring Boot, MySQL, Docker |
+| **Stack principal** | Java, SQL, MySQL, Docker |
 | **Também uso** | Python, YOLO, TypeScript, React, Node.js, PostgreSQL |
 | **Diferencial** | Traduzir norma fiscal em regra de sistema, conversando com a área de negócio |
 | **Formação** | Engenharia da Computação, Centro Universitário Facens (UniFACENS) |
@@ -31,13 +31,13 @@ Cuido da área fiscal do ERP da empresa onde trabalho. Hoje implemento no sistem
 
 **Área fiscal do ERP**
 
-- **Reforma Tributária:** cálculo e destaque de IBS e CBS nos documentos fiscais, incluindo a preparação do sistema para as regras de 2027.
+- **Reforma Tributária:** cálculo e destaque das novas regras fiscais como (IBS e CBS) nos documentos fiscais,  preparação do sistema para as regras de 2027.
 - **NFe e NFCe:** emissão, cancelamento, devolução e tratamento de rejeições na integração com a SEFAZ.
 - **Normas técnicas:** leitura das notas técnicas e adaptação do sistema aos novos schemas XML (XSD).
 - **Trabalho com a equipe fiscal:** consultoria constante com os especialistas para levar a regra correta ao ERP.
 - **Qualidade dos dados:** verificação automática da tributação cadastrada e scripts SQL para correção e virada de regras.
 
-**Tecnologias:** Java 8, Swing, Spring Boot, MySQL, Maven, JUnit, JasperReports, XML/XSD, Docker e Git.
+**Tecnologias:** Java 8, Swing, MySQL, Maven, JUnit, JasperReports, XML/XSD, Docker e Git.
 
 ## Visão computacional
 
@@ -122,12 +122,12 @@ Ainda não. A nota pode ter sido autorizada e só a resposta ter se perdido. Pri
 
 | Área | Tecnologias |
 |---|---|
-| **Backend** | Java, Spring Boot, Node.js, Express, Fastify, Maven |
-| **Banco de dados** | SQL, MySQL, PostgreSQL, Supabase |
-| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Vite |
+| **Backend** | Java, Node.js, Express, Fastify, Maven |
+| **Banco de dados** | MySQL, PostgreSQL, Supabase |
+| **Frontend** | React, Next.js, TypeScript, CSS, Vite |
 | **Infraestrutura** | Docker, Docker Compose, GitHub Actions, Traefik, Linux (VPS) |
 | **Fiscal** | NFe, NFCe, IBS, CBS, ICMS, PIS/COFINS, XML/XSD, integração com a SEFAZ |
-| **IA e visão computacional** | Python, YOLO, OpenCV, CUDA, Firebase |
+| **IA e visão computacional** | Python, YOLO, OpenCV, CUDA, Firebase | Claude code
 | **Dados** | Python, Pandas, NumPy, scikit-learn, Jupyter |
 
 ## Aprendendo agora
